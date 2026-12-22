@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Портфолио Никиты Пищалева — графический дизайн, визуальные проекты, Figma, Python и Photoshop.">
+  <meta property="og:title" content="My Portfolio — Пищалев Никита">
+  <meta property="og:description" content="Избранные работы, навыки и контакты Никиты Пищалева.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/work-02.webp">
+  <meta name="theme-color" content="#482d22">
+  <title>My Portfolio — Пищалев Никита</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#about">К содержанию</a>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Основная навигация">
+      <a href="#about">Обо мне</a>
+      <a href="#works">Работы</a>
+      <a href="#skills">Навыки</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">My Portfolio</h1>
+        <div class="hero-rule" aria-hidden="true"></div>
+        <p class="hero-name">Пищалев Никита</p>
+      </div>
+      <div class="hero-scene" id="hero-scene" aria-hidden="true">
+        <div class="scene-fallback"><i></i><i></i><i></i></div>
+        <canvas id="three-canvas"></canvas>
+      </div>
+      <button class="motion-toggle" id="motion-toggle" type="button" aria-label="Приостановить 3D-анимацию" hidden><span aria-hidden="true">Ⅱ</span></button>
+    </section>
+    <section class="about container" id="about" aria-labelledby="about-heading">
+      <div class="portrait-frame">
+        <img src="assets/portrait.webp" width="960" height="1280" alt="Фотография Никиты Пищалева" loading="lazy">
+      </div>
+      <div class="about-copy">
+        <div>
+          <h2 class="section-heading" id="about-heading">Обо мне</h2>
+          <p class="about-description">Digital-архитектор будущего, создающий безупречный код и визуальное совершенство.</p>
+        </div>
+        <div class="contact-mini">
+          <h3 class="section-heading">Связаться</h3>
+          <div class="social-links">
+            <button class="icon-link" type="button" data-contact="telegram" aria-label="Контакты Telegram"><img src="assets/telegram.svg" alt=""></button>
+            <a class="icon-link" href="mailto:RGPU_RU_RF@mail.ru" aria-label="Написать на электронную почту"><img src="assets/email.svg" alt=""></a>
+            <button class="icon-link" type="button" data-contact="phone" aria-label="Контактный телефон"><img src="assets/phone.svg" alt=""></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="works container" id="works" aria-labelledby="works-heading">
+      <h2 class="section-heading centered" id="works-heading">Работы</h2>
+      <div class="work-grid">
+        <button type="button" class="work" data-title="TRIO WAR" aria-label="Открыть работу TRIO WAR"><img src="assets/work-01.webp" width="1280" height="720" loading="lazy" alt="Афиша TRIO WAR"></button>
+        <button type="button" class="work" data-title="Красные дни" aria-label="Открыть работу Красные дни"><img src="assets/work-02.webp" width="1254" height="1254" loading="lazy" alt="Плакат Красные дни для семей"></button>
+        <button type="button" class="work" data-title="С Днём Победы" aria-label="Открыть работу С Днём Победы"><img src="assets/work-03.webp" width="1078" height="1280" loading="lazy" alt="Иллюстрация С Днём Победы"></button>
+        <button type="button" class="work" data-title="Мероприятия" aria-label="Открыть работу Мероприятия"><img src="assets/work-04.webp" width="1280" height="1280" loading="lazy" alt="Афиша мероприятий"></button>
+        <button type="button" class="work" data-title="Новости сервера" aria-label="Открыть работу Новости сервера"><img src="assets/work-06.webp" width="1280" height="1280" loading="lazy" alt="Баннер Новости сервера"></button>
+        <button type="button" class="work" data-title="Планы на выходные" aria-label="Открыть работу Планы на выходные"><img src="assets/work-08.webp" width="1254" height="1254" loading="lazy" alt="Баннер Какие планы на выходные"></button>
+        <button type="button" class="work" data-title="Важная информация" aria-label="Открыть работу Важная информация"><img src="assets/work-05.webp" width="1254" height="1254" loading="lazy" alt="Баннер Важная информация"></button>
+        <button type="button" class="work" data-title="Стань частью команды" aria-label="Открыть работу Стань частью команды"><img src="assets/work-07.webp" width="640" height="640" loading="lazy" alt="Баннер Стань частью команды"></button>
+        <button type="button" class="work" data-title="Заявление на пост" aria-label="Открыть работу Заявление на пост"><img src="assets/work-09.webp" width="1254" height="1254" loading="lazy" alt="Баннер Заявление на пост"></button>
+      </div>
+    </section>
+    <section class="skills container" id="skills" aria-labelledby="skills-heading">
+      <h2 class="section-heading centered" id="skills-heading">Навыки</h2>
+      <div class="skill-grid">
+        <article class="skill"><header><img src="assets/figma.svg" alt="" width="64" height="64"><h3>Figma</h3></header><p>Владение Figma включает создание интерфейсов любой сложности с использованием компонентов, автолейаутов и стилей. Эффективно применяю векторные инструменты, плагины и системы вариантов для ускорения дизайн-процесса и поддержания единой структуры проекта.</p></article>
+        <article class="skill"><header><img src="assets/python.svg" alt="" width="64" height="64"><h3>Python</h3></header><p>Python — это мощный и гибкий язык программирования, который позволяет автоматизировать задачи, анализировать данные, создавать веб-приложения и работать с искусственным интеллектом благодаря огромной экосистеме библиотек.</p></article>
+        <article class="skill"><header><img src="assets/photoshop.svg" alt="" width="64" height="64"><h3>Photoshop</h3></header><p>Профессиональный инструмент для редактирования растровой графики, позволяющий ретушировать фотографии, создавать цифровые иллюстрации, работать со слоями, масками и цветокоррекцией. Владение фотошопом включает умение нестандартно обрабатывать изображения.</p></article>
+      </div>
+      <div class="back-row"><a class="back-top" href="#top" aria-label="Вернуться к началу страницы"><span aria-hidden="true"></span></a></div>
+    </section>
+  </main>
+  <footer class="site-footer" id="contacts" aria-label="Контакты">
+    <div class="footer-content container">
+      <div class="footer-brand"><h2>Пищалев Никита</h2><a href="#top">My Portfolio</a></div>
+      <address class="footer-contacts">
+        <button type="button" class="contact-line" data-contact="telegram" aria-label="Контакты Telegram"><img src="assets/telegram.svg" alt=""><span>Telegram</span></button>
+        <a class="contact-line" href="mailto:RGPU_RU_RF@mail.ru"><img src="assets/email.svg" alt=""><span>RGPU_RU_RF@mail.ru</span></a>
+        <button type="button" class="contact-line" data-contact="phone"><img src="assets/phone.svg" alt=""><span>+777-77-77-77</span></button>
+      </address>
+    </div>
+  </footer>
+  <dialog class="gallery-dialog" id="gallery-dialog" aria-labelledby="gallery-title">
+    <div class="dialog-header"><h2 id="gallery-title"></h2><button type="button" class="close-dialog" data-close="gallery" aria-label="Закрыть">×</button></div>
+    <div class="gallery-body"><button type="button" class="gallery-arrow" id="previous-work" aria-label="Предыдущая работа">‹</button><img id="gallery-image" alt=""><button type="button" class="gallery-arrow" id="next-work" aria-label="Следующая работа">›</button></div>
+    <p id="gallery-counter" class="gallery-counter" aria-live="polite"></p>
+  </dialog>
+  <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-title">
+    <div class="dialog-header"><h2 id="contact-title"></h2><button type="button" class="close-dialog" data-close="contact" aria-label="Закрыть">×</button></div>
+    <p id="contact-message"></p><a class="contact-mail" href="mailto:RGPU_RU_RF@mail.ru">Написать на почту</a>
+  </dialog>
+</body>
+</html>
